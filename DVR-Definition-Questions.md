@@ -26,8 +26,4 @@ The users of this app are smart phone users which could range from young users s
 
 * customizing options
 * identifiable icons
-![](https://www.avforums.com/styles/avf/editorial/products/dd932896721f5215f4ea2b0a625bbed0_8742.jpg)
-![]( http://www.blogcdn.com/www.engadget.com/media/2011/12/wdtvliveremoteios.jpg)
-![](http://news.xbox.com/~/media/images/media%20assets/entertainment/assets%20for%20articles/20140401%20tv%20and%20smartglass/urc_en.png?h=511&w=620)
-![](http://www.ihelplounge.com/wp-content/uploads/2013/11/SmartGlass-1.jpg)
-![](http://www.windowscentral.com/sites/wpcentral.com/files/styles/xlarge/public/field/image/2014/09/Xbox_One_SmartGlass_How_To_Screen3.jpg?itok=unAILu5x)
+* simplicity
